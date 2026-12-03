@@ -51,3 +51,6 @@ src/Coffer/Coffer.Manager/dist/
 src/Coffer/Coffer.Manager/*.pt
 tools/label-studio/build/
 tools/label-studio/dist/
+
+# Local documentation assets (screenshots gist clone, ERD export)
+documentation assets/
