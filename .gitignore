@@ -54,3 +54,6 @@ tools/label-studio/dist/
 
 # Local documentation assets (screenshots gist clone, ERD export)
 documentation assets/
+
+# Reddit post drafts and replies
+docs/reddit/
